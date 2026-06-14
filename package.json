@@ -17,6 +17,6 @@
   },
   "devDependencies": {
     "custom-cursor": "^2.3.1",
-    "esbuild": "^0.25.0"
+    "esbuild": "^0.28.1"
   }
 }
